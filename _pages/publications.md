@@ -82,7 +82,7 @@ papers:
   group: preprints
   topics: [transfer-learning]
   citation: >-
-    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (2026+)
+    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (2026) (Accepted by the NeurIPS 2026)
   selected: true
   home_venue: Preprint · 2026
   links:
