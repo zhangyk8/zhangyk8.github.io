@@ -58,6 +58,8 @@ papers:
     url: https://github.com/zhangyk8/GGDPC
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/ggdpc2026.bib
+  - label: Talk Slides
+    url: https://zhangyk8.github.io/talks/talk-GGDPC/
 
 - id: emputation
   title: 'Emputation: Identification-Guided Neural Imputation Framework'
@@ -74,6 +76,8 @@ papers:
     url: https://github.com/yjyang00/emputation
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/emputation2026.bib
+  - label: Talk Slides
+    url: https://zhangyk8.github.io/talks/talk-emputation/
 
 - id: tlcqm
   title: Transfer Learning Through Conditional Quantile Matching
