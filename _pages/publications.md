@@ -82,7 +82,7 @@ papers:
   group: preprints
   topics: [transfer-learning]
   citation: >-
-    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (2026) (Accepted by the NeurIPS 2026)
+    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (2026) (Accepted by NeurIPS 2026)
   selected: true
   home_venue: Preprint · 2026
   links:
@@ -93,7 +93,7 @@ papers:
   - label: Poster
     url: https://zhangyk8.github.io/publications/TLCQM_Poster.pdf
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-7
+    url: https://zhangyk8.github.io/talks/talk-TLCQM/
 
 - id: causal-derivatives
   title: Doubly Robust Inference on Causal Derivative Effects for Continuous Treatments
@@ -111,7 +111,7 @@ papers:
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/npDRDeriv2025.bib
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-6
+    url: https://zhangyk8.github.io/talks/talk-DRDeriv/
 
 - id: dose-response
   title: Nonparametric Inference on Dose-Response Curves Without the Positivity Condition
@@ -131,7 +131,7 @@ papers:
   - label: Poster
     url: https://zhangyk8.github.io/publications/NonpDoseResponse.pdf
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-5
+    url: https://zhangyk8.github.io/talks/talk-NPDR/
 
 - id: directional-em
   title: The EM Perspective of Directional Mean Shift Algorithm
@@ -170,7 +170,7 @@ papers:
   - label: Poster
     url: https://zhangyk8.github.io/publications/Debiased_Inf_Poster_Biostat.pdf
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-4
+    url: https://zhangyk8.github.io/talks/talk-HighDInf/
 
 - id: product-spaces
   title: 'Mode and Ridge Estimation in Euclidean and Directional Product Spaces: A Mean Shift Approach'
@@ -214,7 +214,7 @@ papers:
   - label: Poster
     url: https://zhangyk8.github.io/publications/Cosmic_Web_Poster.pdf
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-3
+    url: https://zhangyk8.github.io/talks/talk-Cosmic-Ridges/
 
 - id: DirSCMS
   title: 'Linear Convergence of the Subspace Constrained Mean Shift Algorithm: From Euclidean to Directional
@@ -236,7 +236,7 @@ papers:
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/DirSCMS2021.bib
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-3
+    url: https://zhangyk8.github.io/talks/talk-Cosmic-Ridges/
 
 - id: DirMS
   title: Kernel Smoothing, Mean Shift, and Their Learning Theory with Directional Data
@@ -256,7 +256,7 @@ papers:
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/DirMS2020.bib
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-2
+    url: https://zhangyk8.github.io/talks/talk-DirMS/
 
 - id: bayesian-networks-workshop
   title: 'Learning Bayesian Network Structure by Self-Generating Prior Information: The Two-step Clustering-based
@@ -276,7 +276,7 @@ papers:
   - label: Bib
     url: https://zhangyk8.github.io/publications/bib_files/BN_long2018.bib
   - label: Talk Slides
-    url: https://zhangyk8.github.io/talks/talk-1
+    url: https://zhangyk8.github.io/talks/talk-TSCB/
 
 - id: bayesian-networks-abstract
   title: 'Bayesian Network Structure Learning: The Two-step Clustering-based Algorithm'
