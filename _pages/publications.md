@@ -86,7 +86,7 @@ papers:
   group: preprints
   topics: [transfer-learning]
   citation: >-
-    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (2026) (Accepted by NeurIPS 2026)
+    **Yikun Zhang**, Steven Wilkins-Reeves, Wesley Lee, and Aude Hofleitner. _arXiv: 2602.02358_. (Accepted by NeurIPS 2026)
   selected: true
   home_venue: Preprint · 2026
   links:
@@ -319,7 +319,7 @@ papers:
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18652_. (2025+)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18652_. (2025+, Advances in Statistical Climatology, Meteorology and Oceanography)
   selected: false
   home_venue: ''
   links: []
@@ -332,7 +332,7 @@ papers:
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18808_. (2025+)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18808_. (2025+, Advances in Statistical Climatology, Meteorology and Oceanography)
   selected: false
   home_venue: ''
   links: []
