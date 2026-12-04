@@ -6,7 +6,7 @@ type: ""
 date: 2025-08-28
 excerpt: "- The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Atlanta, USA (Poster, December 2026)
 
-          - [Data Science Week 2026](https://sites.google.com/view/datascienceweek2026/), Purdue University, USA (Poster, November 2026)
+          - [Data Science Week 2026](https://sites.google.com/view/datascienceweek2026/posters-and-short-talks), Purdue University, USA (Poster & Rank 1st of the Poster Competition, December 2026)
 
           - [Statistical Foundations of Generative Modeling](https://www.imsi.institute/activities/statistical-foundations-of-generative-modeling/), Chicago, USA (Poster, October 2026)
 
