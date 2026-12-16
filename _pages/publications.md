@@ -330,7 +330,7 @@ papers:
   title: 'A Practical Introduction to Regression-based Causal Inference in Meteorology (I): All confounders
     measured'
   url: https://doi.org/10.5194/ascmo-12-305-2026
-  year: 2025
+  year: 2026
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
