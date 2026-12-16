@@ -314,28 +314,32 @@ papers:
 - id: meteorology-unmeasured
   title: 'A Practical Introduction to Regression-based Causal Inference in Meteorology (II): Unmeasured
     confounders'
-  url: http://arxiv.org/abs/2506.18652
-  year: 2025
+  url: https://doi.org/10.5194/ascmo-12-327-2026
+  year: 2026
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18652_. (2025+, Advances in Statistical Climatology, Meteorology and Oceanography)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ *12**(2): 327-340. (2026)
   selected: false
   home_venue: ''
-  links: []
+  links:
+  - label: ArXiv Version
+    url: http://arxiv.org/abs/2506.18652
 
 - id: meteorology-measured
   title: 'A Practical Introduction to Regression-based Causal Inference in Meteorology (I): All confounders
     measured'
-  url: http://arxiv.org/abs/2506.18808
+  url: https://doi.org/10.5194/ascmo-12-305-2026
   year: 2025
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _arXiv: 2506.18808_. (2025+, Advances in Statistical Climatology, Meteorology and Oceanography)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ *12**(2): 305--326. (2026)
   selected: false
   home_venue: ''
-  links: []
+  links:
+  - label: ArXiv Version
+    url: http://arxiv.org/abs/2506.18808
 
 - id: blade
   title: 'BLADE: Benchmarking Language Model Agents for Data-Driven Science'
