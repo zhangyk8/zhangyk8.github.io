@@ -319,7 +319,7 @@ papers:
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ *12**(2): 327-340. (2026)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ **12**(2): 327-340. (2026)
   selected: false
   home_venue: ''
   links:
@@ -334,7 +334,7 @@ papers:
   group: other-collaborations
   topics: [causal-inference]
   citation: >-
-    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ *12**(2): 305--326. (2026)
+    Caren Marzban, **Yikun Zhang**, Nicholas Bond, and Michael Richman. _Advances in Statistical Climatology, Meteorology and Oceanography_ **12**(2): 305--326. (2026)
   selected: false
   home_venue: ''
   links:
