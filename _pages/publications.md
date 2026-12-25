@@ -118,7 +118,7 @@ papers:
     url: https://zhangyk8.github.io/talks/talk-DRDeriv/
 
 - id: dose-response
-  title: Nonparametric Inference on Dose-Response Curves Without the Positivity Condition
+  title: Nonparametric Inference on Dose-Response Curves Under Positivity Violations via Integrated Derivative Effects
   url: http://arxiv.org/abs/2405.09003
   year: 2024
   group: preprints
