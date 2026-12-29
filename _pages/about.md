@@ -40,6 +40,7 @@ I received my Ph.D. degree in Statistics from the University of Washington (UW),
         <a href="https://github.com/{{ site.author.github }}"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>
         <a href="{{ site.author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
         <a href="{{ site.author.linkedin }}"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+        <a href="{{ site.author.alphaxiv }}"><i class="fa fa-file-text-o" aria-hidden="true"></i> alphaXiv</a>
       </div>
     </div>
   </aside>
@@ -54,7 +55,7 @@ I received my Ph.D. degree in Statistics from the University of Washington (UW),
 
 My current theoretical research interests lie in
 
-* Nonparametric Statistics (Kernel Smoothing),
+* Nonparametric Statistics,
 * Optimization on Nonlinear Manifolds,
 * High-Dimensional Inference with Missing Data,
 * Causal Inference for Continuous Treatments,
